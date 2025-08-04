@@ -1,0 +1,26 @@
+
+=============================
+Property Website - Frontend Code (React + Vite)
+=============================
+
+Project Structure:
+frontend/
+   ├── public/
+   │   ├── logo.png (placeholder)
+   │   └── bg.jpg (background image)
+   ├── src/
+   │   ├── components/
+   │   │   ├── Navbar.jsx
+   │   │   ├── PropertyCard.jsx
+   │   │   └── AddProperty.jsx
+   │   ├── pages/
+   │   │   ├── Home.jsx
+   │   │   ├── Login.jsx
+   │   │   └── Register.jsx
+   │   ├── App.jsx
+   │   ├── index.css
+   │   └── main.jsx
+   ├── package.json
+   └── vite.config.js
+
+(Contains all frontend code as shown in previous response)
